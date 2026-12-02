@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="Fluxydev — yazılım, araçlar ve dijital projeler.">
+  <title>Fluxydev — Yazılım & Teknoloji</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">F</span><span>fluxy<span class="accent">dev</span></span></a>
+<nav><a href="#projeler">Projeler</a><a href="#indir">İndirmeler</a><a href="#discord">Discord</a><a href="#iletisim">İletişim</a></nav>
+<div class="nav-actions"><button class="btn btn-ghost" id="loginOpen">Giriş yap</button><button class="btn btn-primary" id="registerOpen">Hesap oluştur</button><button class="menu-btn" id="menuBtn">☰</button></div></header>
+<main>
+<section class="hero wrap"><div class="hero-copy"><div class="eyebrow"><i></i> BAĞIMSIZ YAZILIM & TEKNOLOJİ</div><h1>Fikirleri<br><span class="gradient">dijitale</span> dönüştür.</h1><p>Fluxydev; yazılım projeleri, kullanışlı araçlar ve dijital deneyimler için geliştirilmiş bağımsız bir teknoloji alanı.</p><div class="hero-buttons"><a class="btn btn-primary btn-large" href="#projeler">Projeleri keşfet <b>↗</b></a><a class="btn btn-outline btn-large" href="#discord">Topluluğa katıl</a></div><div class="hero-meta"><span><b class="pulse"></b> Sürekli gelişiyor</span><span>·</span><span>Bağımsız geliştirici topluluğu</span></div></div>
+<div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="code-card"><div class="code-top"><span></span><span></span><span></span><small>fluxydev / welcome.js</small></div><pre><span class="muted">// Build something great.</span>
+<span class="pink">const</span> <span class="cyan">fluxydev</span> = {
+  <span class="purple">vision</span>: <span class="green">"Create"</span>,
+  <span class="purple">focus</span>: [<span class="green">"Code"</span>, <span class="green">"Design"</span>],
+  <span class="purple">status</span>: <span class="green">"Building..."</span>
+};
+
+<span class="pink">function</span> <span class="cyan">launch</span>() {
+  <span class="pink">return</span> <span class="green">"Let's make it real."</span>;
+}</pre><div class="code-foot"><span>● SYSTEM ONLINE</span><span>v1.0.0</span></div></div><div class="float-tag tag-a">✦ Clean code</div><div class="float-tag tag-b">⌘ Creative tools</div></div></section>
+<section class="stats wrap"><div><strong>01</strong><span>Merkezî proje alanı</span></div><div><strong>∞</strong><span>Yeni fikirler</span></div><div><strong>24/7</strong><span>Topluluk erişimi</span></div></section>
+<section class="section wrap" id="projeler"><div class="section-head"><div><div class="eyebrow">NE GELİŞTİRİYORUZ?</div><h2>Üret, paylaş, <span class="gradient">geliştir.</span></h2></div><p>Projelerimizi tek bir yerde topluyor, yeni araçları toplulukla buluşturuyoruz.</p></div><div class="feature-grid"><article class="feature-card"><div class="feature-icon">⌘</div><h3>Yazılım projeleri</h3><p>Günlük kullanım için geliştirilen masaüstü araçları ve küçük yardımcı uygulamalar.</p><span class="card-index">01 / PROJECTS</span></article><article class="feature-card"><div class="feature-icon">◈</div><h3>Dijital araçlar</h3><p>İş akışını kolaylaştıran, sade ve işlevsel dijital çözümler.</p><span class="card-index">02 / TOOLS</span></article><article class="feature-card"><div class="feature-icon">↗</div><h3>Topluluk</h3><p>Geri bildirim paylaş, destek al ve geliştirme sürecine katıl.</p><span class="card-index">03 / COMMUNITY</span></article></div></section>
+<section class="section downloads wrap" id="indir"><div class="section-head"><div><div class="eyebrow">DOSYA MERKEZİ</div><h2>İndirmeler</h2></div><p>Fluxydev tarafından paylaşılan araçlara ve sürümlere buradan ulaş.</p></div><div id="downloadList" class="download-list"><div class="empty-state">İndirme listesi yükleniyor...</div></div></section>
+<section class="discord-section wrap" id="discord"><div class="discord-panel"><div class="discord-symbol">◉</div><div><div class="eyebrow">BİRLİKTE DAHA İYİ</div><h2>Topluluğa <span class="gradient">katıl.</span></h2><p>Duyurular, destek ve yeni projeler için Discord sunucumuza göz at.</p></div><a class="btn btn-primary" id="discordLink" href="https://discord.com" target="_blank" rel="noreferrer">Discord'u aç ↗</a></div></section>
+<section class="section wrap contact" id="iletisim"><div class="section-head"><div><div class="eyebrow">BİZE ULAŞ</div><h2>Bir fikrin mi var?</h2></div><p>Görüş, öneri veya iş birliği mesajını bize ilet.</p></div><form id="contactForm" class="contact-form"><label>Adın<input name="name" maxlength="80" required placeholder="Nasıl hitap edelim?"></label><label>E-posta<input name="email" type="email" maxlength="160" required placeholder="ornek@mail.com"></label><label class="full">Mesajın<textarea name="message" maxlength="3000" rows="5" required placeholder="Mesajını yaz..."></textarea></label><div class="form-bottom"><span id="contactStatus" class="status-text"></span><button class="btn btn-primary" type="submit">Mesajı gönder ↗</button></div></form></section>
+</main>
+<footer class="footer wrap"><a class="brand" href="#"><span class="brand-mark">F</span><span>fluxy<span class="accent">dev</span></span></a><span>© <span id="year"></span> Fluxydev. Tüm hakları saklıdır.</span><a href="/admin.html">Yönetici</a></footer>
+<div class="modal-backdrop" id="authModal"><div class="modal"><button class="modal-close" id="modalClose">×</button><div class="eyebrow">FLUXYDEV ACCOUNT</div><h2 id="authTitle">Hesabına giriş yap</h2><form id="authForm"><label id="usernameWrap" class="hidden">Kullanıcı adı<input name="username" minlength="3" maxlength="24" autocomplete="username"></label><label>E-posta<input name="email" type="email" required autocomplete="email"></label><label>Şifre<input name="password" type="password" minlength="8" required autocomplete="current-password"></label><button class="btn btn-primary full-btn" type="submit" id="authSubmit">Giriş yap</button><p class="status-text" id="authStatus"></p></form><p class="switch-auth" id="authSwitch">Hesabın yok mu? <button type="button">Kayıt ol</button></p></div></div>
+<script src="/app.js"></script>
+</body></html>

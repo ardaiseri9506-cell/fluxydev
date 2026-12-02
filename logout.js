@@ -1,0 +1,2 @@
+export async function onRequestPost({request,env}){const token=getCookie(request);if(token)await env.DB.prepare("DELETE FROM sessions WHERE token=?").bind(token).run();return new Response(JSON.stringify({ok:true}),{headers:{"Content-Type":"application/json","Set-Cookie":"fluxy_session=; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=0"}})}
+function getCookie(r){return (r.headers.get("Cookie")||"").split(";").map(x=>x.trim()).find(x=>x.startsWith("fluxy_session="))?.slice(14)}
