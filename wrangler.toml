@@ -1,0 +1,8 @@
+name = "fluxydev"
+compatibility_date = "2026-12-02"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fluxydev-db"
+database_id = "BURAYA_D1_DATABASE_ID"
